@@ -1,299 +1,693 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DTPGZ964FD"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-DTPGZ964FD');
-</script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Delectable Dippers</title>
-<!-- Font Awesome -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<!-- Swiper CSS -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DTPGZ964FD"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DTPGZ964FD');
+    </script>
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Robert Construction Company - Expert Renovations, Flooring, Painting, and Building Services.">
-    <title>Robert Construction Company | Expert Craftsmanship</title>
+    <title>Robert Construction Company | Premium Building & Renovation Services</title>
+    <meta name="description" content="Expert construction, renovations, flooring, painting, and building services. Quality craftsmanship that transforms spaces.">
     
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    >
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
     <style>
-        /* ========================================
-           CSS VARIABLES & RESET
-           ======================================== */
+        /* ============================================
+           DESIGN SYSTEM - PREMIUM CONSTRUCTION
+           ============================================ */
         :root {
-            --primary-blue: #2E77B8;
-            --dark-blue: #1a5f8a;
-            --light-blue: #e8f4f8;
-            --slate-grey: #708090;
-            --charcoal: #36454F;
-            --off-white: #f8fafb;
-            --white: #ffffff;
-            --whatsapp-green: #25D366;
-            --whatsapp-dark: #128C7E;
-            --shadow: 0 5px 20px rgba(0,0,0,0.1);
-            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            /* Color System - Light */
+            --bg-primary: #faf8f5;
+            --bg-secondary: #ffffff;
+            --bg-tertiary: #f0ede8;
+            --bg-dark: #1a1a1a;
+            --bg-card: #ffffff;
+            
+            --text-primary: #1a1a1a;
+            --text-secondary: #4a4a4a;
+            --text-tertiary: #7a7a7a;
+            --text-inverse: #ffffff;
+            
+            --accent-orange: #ff6b35;
+            --accent-orange-dark: #e55a2b;
+            --accent-orange-light: #ff8555;
+            --accent-navy: #1a2332;
+            --accent-amber: #f59e0b;
+            --accent-cream: #f5e6d3;
+            
+            --border-light: rgba(26, 26, 26, 0.08);
+            --border-medium: rgba(26, 26, 26, 0.15);
+            
+            /* Gradients */
+            --gradient-mesh: 
+                radial-gradient(at 20% 30%, rgba(255, 107, 53, 0.12) 0%, transparent 50%),
+                radial-gradient(at 80% 20%, rgba(245, 158, 11, 0.15) 0%, transparent 50%),
+                radial-gradient(at 40% 80%, rgba(26, 35, 50, 0.08) 0%, transparent 50%);
+            
+            --gradient-warm: linear-gradient(135deg, #ff6b35 0%, #ff8555 50%, #f59e0b 100%);
+            --gradient-dark: linear-gradient(135deg, #1a1a1a 0%, #1a2332 100%);
+            
+            /* Shadows */
+            --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.12);
+            --shadow-xl: 0 40px 100px rgba(0, 0, 0, 0.16);
+            --shadow-glow: 0 0 60px rgba(255, 107, 53, 0.3);
+            
+            /* Typography */
+            --font-display: 'Space Grotesk', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --font-serif: 'Instrument Serif', serif;
+            
+            /* Spacing */
+            --space-xs: 0.5rem;
+            --space-sm: 1rem;
+            --space-md: 2rem;
+            --space-lg: 4rem;
+            --space-xl: 8rem;
+            --space-2xl: 12rem;
+            
+            /* Layout */
+            --container: min(1400px, 92vw);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --radius-xl: 32px;
+            --radius-full: 999px;
+            
+            /* Motion */
+            --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+            --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+            --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            --duration-fast: 0.2s;
+            --duration-normal: 0.4s;
+            --duration-slow: 0.8s;
         }
 
+        [data-theme="dark"] {
+            --bg-primary: #0f0f0f;
+            --bg-secondary: #1a1a1a;
+            --bg-tertiary: #252525;
+            --bg-card: #1a1a1a;
+            
+            --text-primary: #faf8f5;
+            --text-secondary: #b8b8b8;
+            --text-tertiary: #7a7a7a;
+            
+            --border-light: rgba(255, 255, 255, 0.08);
+            --border-medium: rgba(255, 255, 255, 0.15);
+            
+            --gradient-mesh: 
+                radial-gradient(at 20% 30%, rgba(255, 107, 53, 0.15) 0%, transparent 50%),
+                radial-gradient(at 80% 20%, rgba(245, 158, 11, 0.12) 0%, transparent 50%),
+                radial-gradient(at 40% 80%, rgba(26, 35, 50, 0.25) 0%, transparent 50%);
+        }
+
+        /* ============================================
+           GLOBAL RESET
+           ============================================ */
         *, *::before, *::after {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
         }
 
         html {
             scroll-behavior: smooth;
+            font-size: 16px;
         }
 
         body {
-            font-family: 'Open Sans', sans-serif;
-            color: var(--charcoal);
-            background-color: var(--white);
+            font-family: var(--font-body);
             line-height: 1.6;
+            color: var(--text-primary);
+            background: var(--bg-primary);
             overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            transition: background-color var(--duration-slow) var(--ease-out), 
+                        color var(--duration-slow) var(--ease-out);
         }
 
-        h1, h2, h3, h4 {
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 700;
-            line-height: 1.3;
+        /* Noise texture overlay */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 9998;
+            mix-blend-mode: overlay;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-display);
+            font-weight: 600;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
         }
 
         a {
             text-decoration: none;
             color: inherit;
-            transition: var(--transition);
+            transition: color var(--duration-normal) var(--ease-out);
         }
 
-        img {
-            max-width: 100%;
-            height: auto;
-            display: block;
+        img { max-width: 100%; display: block; }
+        button { cursor: pointer; border: none; background: none; font-family: inherit; }
+        ul { list-style: none; }
+
+        .container {
+            max-width: var(--container);
+            margin: 0 auto;
         }
 
-        /* ========================================
-           HEADER & NAVIGATION
-           ======================================== */
-        header {
+        /* Selection */
+        ::selection {
+            background: var(--accent-orange);
+            color: white;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: var(--bg-tertiary); }
+        ::-webkit-scrollbar-thumb { 
+            background: var(--accent-orange); 
+            border-radius: 10px;
+        }
+
+        /* ============================================
+           CUSTOM CURSOR
+           ============================================ */
+        .cursor-dot, .cursor-ring {
             position: fixed;
             top: 0;
             left: 0;
+            pointer-events: none;
+            z-index: 99999;
+            mix-blend-mode: difference;
+            transition: transform 0.1s var(--ease-out);
+        }
+
+        .cursor-dot {
+            width: 8px;
+            height: 8px;
+            background: white;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .cursor-ring {
+            width: 40px;
+            height: 40px;
+            border: 1.5px solid white;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: transform 0.3s var(--ease-out), width 0.3s var(--ease-out), height 0.3s var(--ease-out);
+        }
+
+        .cursor-ring.hover {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 1024px) {
+            .cursor-dot, .cursor-ring { display: none; }
+        }
+
+        /* ============================================
+           SCROLL PROGRESS
+           ============================================ */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: var(--gradient-warm);
+            z-index: 10000;
+            width: 0%;
+            transition: width 0.1s linear;
+            box-shadow: 0 0 10px rgba(255, 107, 53, 0.5);
+        }
+
+        /* ============================================
+           PRELOADER
+           ============================================ */
+        .preloader {
+            position: fixed;
+            inset: 0;
+            background: var(--bg-dark);
+            z-index: 99999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            transition: opacity 0.8s var(--ease-out), visibility 0.8s var(--ease-out);
+        }
+
+        .preloader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .preloader-logo {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            color: white;
+            letter-spacing: -0.02em;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .preloader-logo span {
+            display: inline-block;
+            animation: slideUp 0.8s var(--ease-out) forwards;
+            opacity: 0;
+            transform: translateY(100%);
+        }
+
+        .preloader-logo span:nth-child(1) { animation-delay: 0.1s; }
+        .preloader-logo span:nth-child(2) { animation-delay: 0.2s; }
+        .preloader-logo span:nth-child(3) { animation-delay: 0.3s; color: var(--accent-orange); }
+
+        .preloader-bar {
+            width: 200px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.1);
+            margin-top: 2rem;
+            overflow: hidden;
+            border-radius: 2px;
+        }
+
+        .preloader-bar::after {
+            content: '';
+            display: block;
             width: 100%;
-            background: rgba(255, 255, 255, 0.98);
-            backdrop-filter: blur(10px);
-            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+            height: 100%;
+            background: var(--gradient-warm);
+            animation: loading 1.8s var(--ease-in-out) forwards;
+            transform-origin: left;
+        }
+
+        .preloader-text {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.75rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            margin-top: 1rem;
+            font-weight: 500;
+        }
+
+        @keyframes slideUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes loading {
+            0% { transform: scaleX(0); }
+            100% { transform: scaleX(1); }
+        }
+
+        /* ============================================
+           NAVIGATION
+           ============================================ */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
             z-index: 1000;
-            padding: 0.8rem 5%;
+            padding: 1.5rem 0;
+            transition: all var(--duration-normal) var(--ease-out);
+        }
+
+        .nav.scrolled {
+            padding: 1rem 0;
+            background: rgba(250, 248, 245, 0.85);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        [data-theme="dark"] .nav.scrolled {
+            background: rgba(15, 15, 15, 0.85);
+        }
+
+        .nav-inner {
             display: flex;
+            align-items: center;
             justify-content: space-between;
-            align-items: center;
-            transition: var(--transition);
-        }
-
-        header.scrolled {
-            padding: 0.5rem 5%;
-            box-shadow: 0 4px 25px rgba(0,0,0,0.12);
-        }
-
-        .logo-container {
-            display: flex;
-            align-items: center;
-            gap: 12px;
         }
 
         .logo {
-            height: 60px;
-            width: auto;
-            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 1.25rem;
+            letter-spacing: -0.02em;
         }
 
-        header.scrolled .logo {
-            height: 50px;
+        .logo-mark {
+            width: 44px;
+            height: 44px;
+            background: var(--bg-dark);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-orange);
+            font-size: 1.25rem;
+            font-weight: 700;
+            position: relative;
+            overflow: hidden;
+            transition: transform var(--duration-normal) var(--ease-out);
+        }
+
+        .logo-mark::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--gradient-warm);
+            opacity: 0;
+            transition: opacity var(--duration-normal) var(--ease-out);
+        }
+
+        .logo:hover .logo-mark {
+            transform: rotate(-8deg) scale(1.05);
+        }
+
+        .logo:hover .logo-mark::before {
+            opacity: 1;
+        }
+
+        .logo-mark i {
+            position: relative;
+            z-index: 1;
+            transition: color var(--duration-normal) var(--ease-out);
+        }
+
+        .logo:hover .logo-mark i {
+            color: white;
         }
 
         .logo-text {
-            font-size: 1.3rem;
-            font-weight: 800;
-            color: var(--primary-blue);
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+
+        .logo-text .brand {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .logo-text .tagline {
+            font-size: 0.65rem;
+            color: var(--text-tertiary);
+            font-weight: 500;
+            letter-spacing: 0.15em;
             text-transform: uppercase;
-            letter-spacing: 1px;
-            line-height: 1.2;
+            font-family: var(--font-body);
         }
 
-        .logo-text span {
-            display: block;
-            font-size: 0.9rem;
-            color: var(--charcoal);
-        }
-
-        /* Hamburger Button */
-        .hamburger {
-            cursor: pointer;
-            z-index: 1001;
-            padding: 8px;
-            background: transparent;
-            border: none;
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-            transition: var(--transition);
-        }
-
-        .hamburger:focus {
-            outline: 2px solid var(--primary-blue);
-            outline-offset: 4px;
-            border-radius: 4px;
-        }
-
-        .bar {
-            display: block;
-            width: 28px;
-            height: 3.5px;
-            background-color: var(--primary-blue);
-            border-radius: 3px;
-            transition: var(--transition);
-            transform-origin: center;
-        }
-
-        .hamburger.active .bar:nth-child(1) {
-            transform: translateY(9.5px) rotate(45deg);
-            background-color: var(--white);
-        }
-
-        .hamburger.active .bar:nth-child(2) {
-            opacity: 0;
-            transform: scale(0);
-        }
-
-        .hamburger.active .bar:nth-child(3) {
-            transform: translateY(-9.5px) rotate(-45deg);
-            background-color: var(--white);
-        }
-
-        /* Mobile Navigation */
         .nav-menu {
-            position: fixed;
-            top: 0;
-            right: -100%;
-            width: 85%;
-            max-width: 400px;
-            height: 100vh;
-            background: linear-gradient(135deg, var(--charcoal) 0%, var(--dark-blue) 100%);
             display: flex;
-            flex-direction: column;
-            justify-content: center;
             align-items: center;
-            transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: -10px 0 30px rgba(0,0,0,0.3);
-            z-index: 999;
+            gap: 2.5rem;
         }
-
-        .nav-menu.active {
-            right: 0;
-        }
-
-        .nav-item {
-            margin: 1.5rem 0;
-            opacity: 0;
-            transform: translateX(30px);
-            transition: all 0.3s ease;
-        }
-
-        .nav-menu.active .nav-item {
-            opacity: 1;
-            transform: translateX(0);
-        }
-
-        .nav-menu.active .nav-item:nth-child(1) { transition-delay: 0.1s; }
-        .nav-menu.active .nav-item:nth-child(2) { transition-delay: 0.15s; }
-        .nav-menu.active .nav-item:nth-child(3) { transition-delay: 0.2s; }
-        .nav-menu.active .nav-item:nth-child(4) { transition-delay: 0.25s; }
-        .nav-menu.active .nav-item:nth-child(5) { transition-delay: 0.3s; }
 
         .nav-link {
-            color: var(--white);
-            font-size: 1.5rem;
-            font-weight: 600;
-            font-family: 'Montserrat', sans-serif;
-            padding: 12px 24px;
             position: relative;
-            display: block;
-            text-align: center;
-            min-width: 200px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            padding: 0.5rem 0;
+            transition: color var(--duration-normal) var(--ease-out);
         }
 
         .nav-link::after {
             content: '';
             position: absolute;
             bottom: 0;
-            left: 50%;
-            transform: translateX(-50%) scaleX(0);
-            width: 80%;
-            height: 3px;
-            background: var(--whatsapp-green);
-            border-radius: 2px;
-            transition: transform 0.3s ease;
-            transform-origin: center;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-orange);
+            transition: width var(--duration-normal) var(--ease-out);
         }
 
-        .nav-link:hover::after,
-        .nav-link:focus::after {
-            transform: translateX(-50%) scaleX(1);
+        .nav-link:hover {
+            color: var(--text-primary);
         }
 
-        .nav-link:hover,
-        .nav-link:focus {
-            color: var(--whatsapp-green);
-            outline: none;
+        .nav-link:hover::after {
+            width: 100%;
         }
 
-        /* ========================================
-           HERO SECTION
-           ======================================== */
-        .hero {
-            height: 100vh;
-            background: linear-gradient(135deg, rgba(46, 119, 184, 0.85) 0%, rgba(26, 95, 138, 0.9) 100%),
-                        url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
+        .nav-actions {
             display: flex;
-            flex-direction: column;
-            justify-content: center;
             align-items: center;
-            text-align: center;
-            padding: 0 20px;
+            gap: 1rem;
+        }
+
+        .theme-toggle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--bg-tertiary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-primary);
+            transition: all var(--duration-normal) var(--ease-out);
+            border: 1px solid var(--border-light);
+        }
+
+        .theme-toggle:hover {
+            background: var(--accent-orange);
+            color: white;
+            transform: rotate(180deg);
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: var(--bg-dark);
+            color: white;
+            border-radius: var(--radius-full);
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all var(--duration-normal) var(--ease-out);
             position: relative;
             overflow: hidden;
         }
 
-        .hero::before {
+        .nav-cta::before {
             content: '';
             position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            height: 150px;
-            background: linear-gradient(to top, rgba(255,255,255,1), transparent);
+            inset: 0;
+            background: var(--gradient-warm);
+            transform: translateX(-100%);
+            transition: transform var(--duration-normal) var(--ease-out);
+        }
+
+        .nav-cta span, .nav-cta i {
+            position: relative;
+            z-index: 1;
+        }
+
+        .nav-cta:hover::before {
+            transform: translateX(0);
+        }
+
+        .nav-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            width: 26px;
+            height: 2px;
+            background: var(--text-primary);
+            transition: all var(--duration-normal) var(--ease-out);
+            transform-origin: center;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+
+        /* ============================================
+           HERO SECTION
+           ============================================ */
+        .hero {
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            padding: 8rem 0 4rem;
+            overflow: hidden;
+        }
+
+        .hero-mesh {
+            position: absolute;
+            inset: 0;
+            background: var(--gradient-mesh);
+            z-index: 0;
+            animation: meshMove 20s ease-in-out infinite;
+        }
+
+        @keyframes meshMove {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(2deg); }
+        }
+
+        .hero-grid-bg {
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(var(--border-light) 1px, transparent 1px),
+                linear-gradient(90deg, var(--border-light) 1px, transparent 1px);
+            background-size: 60px 60px;
+            mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+            z-index: 1;
         }
 
         .hero-content {
             position: relative;
-            z-index: 1;
-            animation: fadeInUp 1s ease;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-text {
+            max-width: 700px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-medium);
+            border-radius: var(--radius-full);
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-sm);
+            animation: fadeInUp 0.8s var(--ease-out) 0.2s backwards;
+        }
+
+        .hero-badge-dot {
+            width: 8px;
+            height: 8px;
+            background: #10b981;
+            border-radius: 50%;
+            animation: pulse-dot 2s ease-in-out infinite;
+            box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+        }
+
+        @keyframes pulse-dot {
+            0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+
+        .hero-title {
+            font-size: clamp(3rem, 7vw, 6rem);
+            font-weight: 600;
+            line-height: 0.95;
+            letter-spacing: -0.04em;
+            margin-bottom: 2rem;
+        }
+
+        .hero-title .line {
+            display: block;
+            overflow: hidden;
+        }
+
+        .hero-title .line-inner {
+            display: block;
+            animation: slideUpReveal 1s var(--ease-out) forwards;
+            opacity: 0;
+            transform: translateY(100%);
+        }
+
+        .hero-title .line:nth-child(1) .line-inner { animation-delay: 0.4s; }
+        .hero-title .line:nth-child(2) .line-inner { animation-delay: 0.55s; }
+        .hero-title .line:nth-child(3) .line-inner { animation-delay: 0.7s; }
+
+        @keyframes slideUpReveal {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-title .accent {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-weight: 400;
+            color: var(--accent-orange);
+            letter-spacing: -0.02em;
+        }
+
+        .hero-description {
+            font-size: 1.15rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 2.5rem;
+            max-width: 540px;
+            animation: fadeInUp 0.8s var(--ease-out) 1s backwards;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 4rem;
+            animation: fadeInUp 0.8s var(--ease-out) 1.2s backwards;
         }
 
         @keyframes fadeInUp {
@@ -301,311 +695,620 @@ gtag('config', 'G-DTPGZ964FD');
             to { opacity: 1; transform: translateY(0); }
         }
 
-        .hero h1 {
-            color: var(--white);
-            font-size: 3.5rem;
-            margin-bottom: 1.5rem;
-            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
-            font-weight: 800;
-        }
-
-        .hero p {
-            color: rgba(255,255,255,0.95);
-            font-size: 1.3rem;
-            margin-bottom: 2.5rem;
-            max-width: 700px;
-            font-weight: 400;
-        }
-
-        .cta-group {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        .cta-btn {
-            background-color: var(--white);
-            color: var(--primary-blue);
-            padding: 18px 40px;
-            border-radius: 50px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            border: 3px solid var(--white);
+        .btn {
             display: inline-flex;
             align-items: center;
-            gap: 10px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
-        }
-
-        .cta-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 30px rgba(0,0,0,0.3);
-        }
-
-        .cta-btn.secondary {
-            background-color: transparent;
-            color: var(--white);
-            border-color: var(--white);
-        }
-
-        .cta-btn.secondary:hover {
-            background-color: var(--white);
-            color: var(--primary-blue);
-        }
-
-        /* ========================================
-           WHATSAPP WIDGET
-           ======================================== */
-        .whatsapp-widget {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            z-index: 999;
-            display: flex;
-            flex-direction: column;
-            align-items: flex-end;
-            gap: 15px;
-        }
-
-        .whatsapp-tooltip {
-            background: var(--white);
-            padding: 12px 20px;
-            border-radius: 10px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            gap: 0.75rem;
+            padding: 1rem 2rem;
+            border-radius: var(--radius-full);
+            font-size: 0.95rem;
             font-weight: 600;
-            color: var(--charcoal);
-            opacity: 0;
-            transform: translateX(20px);
-            transition: var(--transition);
-            white-space: nowrap;
+            transition: all var(--duration-normal) var(--ease-out);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            border: none;
         }
 
-        .whatsapp-widget:hover .whatsapp-tooltip {
-            opacity: 1;
-            transform: translateX(0);
+        .btn-primary {
+            background: var(--bg-dark);
+            color: white;
         }
 
-        .whatsapp-float {
-            width: 65px;
-            height: 65px;
-            background: linear-gradient(135deg, var(--whatsapp-green) 0%, var(--whatsapp-dark) 100%);
-            border-radius: 50%;
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--gradient-warm);
+            transform: translateY(100%);
+            transition: transform var(--duration-normal) var(--ease-out);
+        }
+
+        .btn-primary:hover::before {
+            transform: translateY(0);
+        }
+
+        .btn-primary span, .btn-primary i {
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-medium);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-dark);
+            color: white;
+            border-color: var(--bg-dark);
+            transform: translateY(-3px);
+        }
+
+        .btn-icon {
+            width: 20px;
+            height: 20px;
+            transition: transform var(--duration-normal) var(--ease-out);
+        }
+
+        .btn:hover .btn-icon {
+            transform: translateX(4px);
+        }
+
+        /* Hero Stats */
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-light);
+            animation: fadeInUp 0.8s var(--ease-out) 1.4s backwards;
+        }
+
+        .hero-stat-value {
+            font-family: var(--font-display);
+            font-size: 2.5rem;
+            font-weight: 600;
+            line-height: 1;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.5rem;
+            background: var(--gradient-warm);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-stat-label {
+            font-size: 0.8rem;
+            color: var(--text-tertiary);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 500;
+        }
+
+        /* Hero Visual */
+        .hero-visual {
+            position: relative;
+            height: 600px;
+            animation: fadeIn 1s var(--ease-out) 0.8s backwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .hero-card {
+            position: absolute;
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-xl);
+            padding: 1.5rem;
+            transition: transform var(--duration-slow) var(--ease-out);
+            border: 1px solid var(--border-light);
+        }
+
+        .hero-card-1 {
+            top: 0;
+            right: 0;
+            width: 280px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero-card-2 {
+            bottom: 10%;
+            left: 0;
+            width: 240px;
+            animation: float 6s ease-in-out infinite 1.5s;
+        }
+
+        .hero-card-3 {
+            top: 40%;
+            right: 10%;
+            width: 200px;
+            animation: float 6s ease-in-out infinite 3s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .hero-card-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-card-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: var(--gradient-warm);
             display: flex;
             align-items: center;
             justify-content: center;
-            color: var(--white);
-            font-size: 2rem;
-            box-shadow: 0 5px 25px rgba(37, 211, 102, 0.4);
-            transition: var(--transition);
-            animation: pulse 2s infinite;
-            cursor: pointer;
+            color: white;
+            font-size: 1.1rem;
         }
 
-        @keyframes pulse {
-            0%, 100% { box-shadow: 0 5px 25px rgba(37, 211, 102, 0.4); }
-            50% { box-shadow: 0 5px 40px rgba(37, 211, 102, 0.6); }
+        .hero-card-title {
+            font-size: 0.95rem;
+            font-weight: 600;
         }
 
-        .whatsapp-float:hover {
-            transform: scale(1.1) rotate(5deg);
-            animation: none;
+        .hero-card-subtitle {
+            font-size: 0.75rem;
+            color: var(--text-tertiary);
         }
 
-        /* ========================================
-           SECTIONS & SERVICES
-           ======================================== */
-        .section-padding { padding: 100px 5%; }
-
-        .section-title {
-            text-align: center;
-            margin-bottom: 4rem;
+        .hero-card-content {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
         }
 
-        .section-title h2 {
-            font-size: 2.8rem;
-            color: var(--charcoal);
-            margin-bottom: 15px;
-            position: relative;
-            display: inline-block;
+        .hero-card-metric {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-light);
         }
 
-        .section-title h2::after {
-            content: '';
+        .hero-card-metric-value {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--accent-orange);
+        }
+
+        .hero-card-metric-label {
+            font-size: 0.7rem;
+            color: var(--text-tertiary);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .hero-card-progress {
+            height: 6px;
+            background: var(--bg-tertiary);
+            border-radius: 3px;
+            overflow: hidden;
+            margin-top: 0.75rem;
+        }
+
+        .hero-card-progress-bar {
+            height: 100%;
+            background: var(--gradient-warm);
+            border-radius: 3px;
+            animation: progressFill 2s var(--ease-out) 1.5s backwards;
+        }
+
+        @keyframes progressFill {
+            from { width: 0; }
+        }
+
+        /* Scroll indicator */
+        .scroll-indicator {
             position: absolute;
-            bottom: -10px;
+            bottom: 2rem;
             left: 50%;
             transform: translateX(-50%);
-            width: 80px;
-            height: 4px;
-            background: linear-gradient(to right, var(--primary-blue), var(--whatsapp-green));
-            border-radius: 2px;
-        }
-
-        .section-title p {
-            color: var(--slate-grey);
-            font-size: 1.1rem;
-            margin-top: 25px;
-        }
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 35px;
-        }
-
-        .service-card {
-            background: var(--white);
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: var(--shadow);
-            transition: var(--transition);
             display: flex;
             flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-tertiary);
+            font-size: 0.7rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            z-index: 2;
+            animation: fadeInUp 0.8s var(--ease-out) 1.6s backwards;
+        }
+
+        .scroll-indicator-line {
+            width: 1px;
+            height: 40px;
+            background: linear-gradient(to bottom, var(--text-tertiary), transparent);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .scroll-indicator-line::after {
+            content: '';
+            position: absolute;
+            top: -40px;
+            left: 0;
+            width: 100%;
+            height: 40px;
+            background: var(--accent-orange);
+            animation: scrollLine 2s ease-in-out infinite;
+        }
+
+        @keyframes scrollLine {
+            0% { top: -40px; }
+            100% { top: 40px; }
+        }
+
+        /* ============================================
+           MARQUEE SERVICES
+           ============================================ */
+        .marquee {
+            padding: 3rem 0;
+            background: var(--bg-dark);
+            overflow: hidden;
             position: relative;
         }
 
-        .service-card::before {
+        .marquee::before, .marquee::after {
             content: '';
             position: absolute;
             top: 0;
+            width: 150px;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .marquee::before {
             left: 0;
+            background: linear-gradient(to right, var(--bg-dark), transparent);
+        }
+
+        .marquee::after {
             right: 0;
-            height: 5px;
-            background: linear-gradient(to right, var(--primary-blue), var(--whatsapp-green));
-            transform: scaleX(0);
-            transition: var(--transition);
+            background: linear-gradient(to left, var(--bg-dark), transparent);
         }
 
-        .service-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
-        }
-
-        .service-card:hover::before { transform: scaleX(1); }
-
-        .service-img {
-            height: 220px;
-            width: 100%;
-            object-fit: cover;
-            transition: var(--transition);
-        }
-
-        .service-card:hover .service-img { transform: scale(1.05); }
-
-        .service-content {
-            padding: 30px;
-            flex-grow: 1;
+        .marquee-track {
             display: flex;
-            flex-direction: column;
+            gap: 4rem;
+            animation: marquee 30s linear infinite;
+            width: max-content;
         }
 
-        .service-icon {
-            width: 60px;
-            height: 60px;
-            background: var(--light-blue);
-            border-radius: 12px;
+        .marquee-item {
             display: flex;
             align-items: center;
-            justify-content: center;
-            font-size: 1.8rem;
-            color: var(--primary-blue);
-            margin-bottom: 20px;
+            gap: 1rem;
+            color: rgba(255, 255, 255, 0.7);
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 500;
+            white-space: nowrap;
+            transition: color var(--duration-normal) var(--ease-out);
         }
 
-        .service-content h3 {
-            color: var(--primary-blue);
-            margin-bottom: 12px;
-            font-size: 1.4rem;
+        .marquee-item:hover {
+            color: var(--accent-orange);
         }
 
-        .service-content p {
-            color: var(--slate-grey);
-            font-size: 0.95rem;
-            margin-bottom: 25px;
-            flex-grow: 1;
+        .marquee-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--accent-orange);
+            border-radius: 50%;
         }
 
-        .whatsapp-btn {
-            display: flex;
+        @keyframes marquee {
+            to { transform: translateX(-50%); }
+        }
+
+        /* ============================================
+           SECTION STYLES
+           ============================================ */
+        .section {
+            padding: var(--space-xl) 0;
+            position: relative;
+        }
+
+        .section-header {
+            max-width: 800px;
+            margin-bottom: var(--space-lg);
+        }
+
+        .section-header.center {
+            text-align: center;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-label {
+            display: inline-flex;
             align-items: center;
-            justify-content: center;
-            gap: 10px;
-            background: linear-gradient(135deg, var(--whatsapp-green) 0%, var(--whatsapp-dark) 100%);
-            color: var(--white);
-            padding: 14px;
-            border-radius: 8px;
+            gap: 0.75rem;
+            font-size: 0.75rem;
             font-weight: 600;
-            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--accent-orange);
+            margin-bottom: 1.5rem;
         }
 
-        .whatsapp-btn:hover {
+        .section-label::before {
+            content: '';
+            width: 30px;
+            height: 1px;
+            background: var(--accent-orange);
+        }
+
+        .section-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title .serif {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-weight: 400;
+            color: var(--accent-orange);
+        }
+
+        .section-description {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            max-width: 600px;
+        }
+
+        .section-header.center .section-description {
+            margin: 0 auto;
+        }
+
+        /* ============================================
+           SERVICES BENTO GRID
+           ============================================ */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            grid-auto-rows: minmax(180px, auto);
+            gap: 1.5rem;
+        }
+
+        .bento-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            border: 1px solid var(--border-light);
+            transition: all var(--duration-normal) var(--ease-out);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--accent-orange);
+        }
+
+        .bento-card.large { grid-column: span 4; grid-row: span 2; }
+        .bento-card.medium { grid-column: span 2; grid-row: span 2; }
+        .bento-card.small { grid-column: span 2; }
+        .bento-card.wide { grid-column: span 3; }
+
+        .bento-card.dark {
+            background: var(--bg-dark);
+            color: white;
+            border-color: transparent;
+        }
+
+        .bento-card.dark .bento-description {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .bento-card.accent {
+            background: var(--gradient-warm);
+            color: white;
+            border-color: transparent;
+        }
+
+        .bento-card.accent .bento-description {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .bento-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            background: var(--bg-tertiary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-orange);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            transition: all var(--duration-normal) var(--ease-out);
+        }
+
+        .bento-card:hover .bento-icon {
+            background: var(--accent-orange);
+            color: white;
+            transform: rotate(-8deg) scale(1.05);
+        }
+
+        .bento-card.dark .bento-icon {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--accent-orange);
+        }
+
+        .bento-card.accent .bento-icon {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+
+        .bento-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            line-height: 1.2;
+        }
+
+        .bento-card.large .bento-title {
+            font-size: 2.5rem;
+        }
+
+        .bento-description {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .bento-stat {
+            font-family: var(--font-display);
+            font-size: 4rem;
+            font-weight: 600;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.03em;
+        }
+
+        .bento-card.accent .bento-stat {
+            color: white;
+        }
+
+        .bento-stat-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            opacity: 0.7;
+        }
+
+        .bento-visual {
+            position: absolute;
+            bottom: -20px;
+            right: -20px;
+            width: 200px;
+            height: 200px;
+            opacity: 0.1;
+            font-size: 12rem;
+            color: currentColor;
+        }
+
+        .bento-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+            padding: 0.75rem 1.25rem;
+            background: #25D366;
+            color: white;
+            border-radius: var(--radius-full);
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all var(--duration-normal) var(--ease-out);
+        }
+
+        .bento-whatsapp:hover {
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
         }
 
-        /* ========================================
-           GALLERY & LIGHTBOX
-           ======================================== */
-        .gallery-section { background: var(--off-white); }
-
+        /* ============================================
+           GALLERY SECTION
+           ============================================ */
         .gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
+            gap: 1.5rem;
         }
 
         .gallery-item {
             position: relative;
             overflow: hidden;
-            border-radius: 12px;
-            height: 280px;
-            box-shadow: var(--shadow);
+            border-radius: var(--radius-lg);
+            height: 320px;
+            box-shadow: var(--shadow-md);
             cursor: pointer;
+            transition: all var(--duration-normal) var(--ease-out);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-xl);
         }
 
         .gallery-item img {
             width: 100%;
             height: 100%;
             object-fit: cover;
-            transition: var(--transition);
+            transition: transform var(--duration-slow) var(--ease-out);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
         }
 
         .gallery-overlay {
             position: absolute;
             inset: 0;
-            background: linear-gradient(to top, rgba(46, 119, 184, 0.9), transparent);
+            background: linear-gradient(to top, rgba(26, 26, 26, 0.95), transparent 60%);
             display: flex;
             flex-direction: column;
             justify-content: flex-end;
-            padding: 25px;
+            padding: 2rem;
             opacity: 0;
-            transition: var(--transition);
+            transition: opacity var(--duration-normal) var(--ease-out);
         }
 
-        .gallery-item:hover .gallery-overlay { opacity: 1; }
-        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
 
         .gallery-overlay h3 {
-            color: var(--white);
-            font-size: 1.3rem;
+            color: white;
+            font-size: 1.5rem;
             transform: translateY(20px);
-            transition: var(--transition);
+            transition: transform var(--duration-normal) var(--ease-out);
         }
 
-        .gallery-item:hover .gallery-overlay h3 { transform: translateY(0); }
+        .gallery-item:hover .gallery-overlay h3 {
+            transform: translateY(0);
+        }
 
         .gallery-overlay p {
-            color: rgba(255,255,255,0.9);
+            color: rgba(255, 255, 255, 0.9);
             font-size: 0.9rem;
-            margin-top: 5px;
+            margin-top: 0.5rem;
             transform: translateY(20px);
-            transition: var(--transition);
-            transition-delay: 0.1s;
+            transition: transform var(--duration-normal) var(--ease-out) 0.1s;
         }
 
-        .gallery-item:hover .gallery-overlay p { transform: translateY(0); }
+        .gallery-item:hover .gallery-overlay p {
+            transform: translateY(0);
+        }
 
         /* Lightbox */
         .lightbox {
@@ -642,13 +1345,15 @@ gtag('config', 'G-DTPGZ964FD');
             transition: transform 0.3s ease, opacity 0.2s ease;
         }
 
-        .lightbox.active .lightbox-img { transform: scale(1); }
+        .lightbox.active .lightbox-img {
+            transform: scale(1);
+        }
 
         .lightbox-close {
             position: absolute;
             top: 20px;
             right: 40px;
-            color: var(--white);
+            color: white;
             font-size: 3rem;
             cursor: pointer;
             width: 50px;
@@ -658,7 +1363,7 @@ gtag('config', 'G-DTPGZ964FD');
             justify-content: center;
             border-radius: 50%;
             background: rgba(255,255,255,0.1);
-            transition: var(--transition);
+            transition: all var(--duration-normal) var(--ease-out);
             z-index: 2001;
         }
 
@@ -671,7 +1376,7 @@ gtag('config', 'G-DTPGZ964FD');
             position: absolute;
             top: 50%;
             transform: translateY(-50%);
-            color: var(--white);
+            color: white;
             font-size: 2.5rem;
             cursor: pointer;
             width: 60px;
@@ -681,7 +1386,7 @@ gtag('config', 'G-DTPGZ964FD');
             justify-content: center;
             border-radius: 50%;
             background: rgba(255,255,255,0.1);
-            transition: var(--transition);
+            transition: all var(--duration-normal) var(--ease-out);
             user-select: none;
         }
 
@@ -693,25 +1398,12 @@ gtag('config', 'G-DTPGZ964FD');
         .lightbox-prev { left: 20px; }
         .lightbox-next { right: 20px; }
 
-        .lightbox-counter {
-            position: absolute;
-            bottom: 30px;
-            left: 50%;
-            transform: translateX(-50%);
-            color: var(--white);
-            font-size: 1.1rem;
-            background: rgba(0,0,0,0.6);
-            padding: 10px 25px;
-            border-radius: 30px;
-            font-weight: 600;
-        }
-
         .lightbox-caption {
             position: absolute;
             bottom: 30px;
             left: 50%;
             transform: translateX(-50%);
-            color: var(--white);
+            color: white;
             text-align: center;
             background: rgba(0,0,0,0.7);
             padding: 15px 30px;
@@ -719,485 +1411,1146 @@ gtag('config', 'G-DTPGZ964FD');
             max-width: 80%;
         }
 
-        .lightbox-caption h3 { font-size: 1.3rem; margin-bottom: 5px; }
-        .lightbox-caption p { font-size: 0.95rem; opacity: 0.9; }
-
-        /* ========================================
-           TESTIMONIALS & CONTACT
-           ======================================== */
-        .testimonials { background: var(--white); }
-
-        .testimonial-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 30px;
+        .lightbox-caption h3 {
+            font-size: 1.3rem;
+            margin-bottom: 5px;
         }
 
-        .testimonial-card {
-            background: var(--off-white);
-            padding: 35px;
-            border-radius: 15px;
-            border-left: 5px solid var(--primary-blue);
-            transition: var(--transition);
+        .lightbox-caption p {
+            font-size: 0.95rem;
+            opacity: 0.9;
         }
 
-        .testimonial-card:hover {
-            transform: translateX(10px);
-            box-shadow: var(--shadow);
-        }
-
-        .stars { color: #ffc107; margin-bottom: 15px; font-size: 1.1rem; }
-
-        .testimonial-card p {
-            color: var(--charcoal);
-            font-style: italic;
-            margin-bottom: 20px;
-            line-height: 1.8;
-        }
-
-        .testimonial-author {
-            font-weight: 700;
-            color: var(--primary-blue);
-        }
-
-        /* Contact Section */
-        .contact-section {
-            background: linear-gradient(135deg, var(--charcoal) 0%, var(--dark-blue) 100%);
-            color: var(--white);
-            text-align: center;
+        /* ============================================
+           TESTIMONIALS
+           ============================================ */
+        .testimonials {
+            background: var(--bg-dark);
+            color: white;
             position: relative;
             overflow: hidden;
         }
 
-        .contact-section::before {
+        .testimonials::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--gradient-mesh);
+            opacity: 0.5;
+        }
+
+        .testimonials .section-title {
+            color: white;
+        }
+
+        .testimonials .section-description {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .testimonials-slider {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .testimonial-track {
+            overflow: hidden;
+        }
+
+        .testimonial-slides {
+            display: flex;
+            transition: transform 0.6s var(--ease-out);
+        }
+
+        .testimonial-slide {
+            min-width: 100%;
+            padding: 0 2rem;
+            text-align: center;
+        }
+
+        .testimonial-quote {
+            font-family: var(--font-serif);
+            font-size: clamp(1.5rem, 3vw, 2.25rem);
+            font-style: italic;
+            line-height: 1.4;
+            margin-bottom: 2.5rem;
+            color: white;
+            position: relative;
+        }
+
+        .testimonial-quote::before {
+            content: '"';
+            position: absolute;
+            top: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 8rem;
+            color: var(--accent-orange);
+            opacity: 0.3;
+            font-family: var(--font-serif);
+            line-height: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .testimonial-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: var(--gradient-warm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: 1.25rem;
+        }
+
+        .testimonial-info {
+            text-align: left;
+        }
+
+        .testimonial-name {
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .testimonial-role {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .testimonial-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 3rem;
+        }
+
+        .testimonial-btn {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all var(--duration-normal) var(--ease-out);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .testimonial-btn:hover {
+            background: var(--accent-orange);
+            border-color: var(--accent-orange);
+            transform: scale(1.1);
+        }
+
+        .testimonial-dots {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .testimonial-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all var(--duration-normal) var(--ease-out);
+        }
+
+        .testimonial-dot.active {
+            background: var(--accent-orange);
+            width: 24px;
+            border-radius: 4px;
+        }
+
+        /* ============================================
+           CONTACT SECTION
+           ============================================ */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .contact-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-card {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            background: var(--bg-card);
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-light);
+            transition: all var(--duration-normal) var(--ease-out);
+        }
+
+        .contact-card:hover {
+            border-color: var(--accent-orange);
+            transform: translateX(8px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            background: var(--bg-tertiary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-orange);
+            font-size: 1.25rem;
+            flex-shrink: 0;
+            transition: all var(--duration-normal) var(--ease-out);
+        }
+
+        .contact-card:hover .contact-icon {
+            background: var(--accent-orange);
+            color: white;
+        }
+
+        .contact-label {
+            font-size: 0.75rem;
+            color: var(--text-tertiary);
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-bottom: 0.25rem;
+            font-weight: 500;
+        }
+
+        .contact-value {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .contact-value a {
+            color: inherit;
+        }
+
+        /* ============================================
+           CTA SECTION
+           ============================================ */
+        .cta-section {
+            padding: var(--space-xl) 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-card {
+            background: var(--bg-dark);
+            border-radius: var(--radius-xl);
+            padding: clamp(3rem, 6vw, 6rem);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            color: white;
+        }
+
+        .cta-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--gradient-mesh);
+            opacity: 0.8;
+        }
+
+        .cta-card::after {
             content: '';
             position: absolute;
             top: -50%;
-            right: -20%;
-            width: 600px;
-            height: 600px;
-            background: rgba(255,255,255,0.03);
-            border-radius: 50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 107, 53, 0.2) 0%, transparent 40%);
+            animation: rotate 30s linear infinite;
         }
 
-        .contact-section h2 { color: var(--white); }
-        .contact-section .line { background: var(--whatsapp-green); }
+        @keyframes rotate {
+            to { transform: rotate(360deg); }
+        }
 
-        .contact-grid {
+        .cta-content {
+            position: relative;
+            z-index: 1;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .cta-title .serif {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-weight: 400;
+            color: var(--accent-orange);
+        }
+
+        .cta-description {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 2.5rem;
+            line-height: 1.7;
+        }
+
+        .cta-actions {
             display: flex;
-            flex-wrap: wrap;
+            gap: 1rem;
             justify-content: center;
-            gap: 50px;
-            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .cta-actions .btn-primary {
+            background: var(--accent-orange);
+        }
+
+        .cta-actions .btn-primary::before {
+            background: white;
+        }
+
+        .cta-actions .btn-primary:hover {
+            color: var(--bg-dark);
+        }
+
+        .cta-actions .btn-secondary {
+            color: white;
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .cta-actions .btn-secondary:hover {
+            background: white;
+            color: var(--bg-dark);
+            border-color: white;
+        }
+
+        /* ============================================
+           FOOTER
+           ============================================ */
+        .footer {
+            background: var(--bg-dark);
+            color: white;
+            padding: var(--space-lg) 0 var(--space-md);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: var(--gradient-mesh);
+            opacity: 0.3;
+        }
+
+        .footer-top {
+            padding-bottom: var(--space-lg);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
             position: relative;
             z-index: 1;
         }
 
-        .contact-item {
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .footer-brand p {
+            color: rgba(255, 255, 255, 0.6);
+            margin: 1.5rem 0;
+            max-width: 350px;
+            line-height: 1.7;
+        }
+
+        .footer .logo-text .brand {
+            color: white;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .footer-social a {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all var(--duration-normal) var(--ease-out);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-social a:hover {
+            background: var(--accent-orange);
+            border-color: var(--accent-orange);
+            transform: translateY(-4px);
+        }
+
+        .footer-column h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-bottom: 1.5rem;
+            color: white;
+            font-weight: 600;
+        }
+
+        .footer-links {
             display: flex;
             flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+            transition: all var(--duration-normal) var(--ease-out);
+            display: inline-flex;
             align-items: center;
-            padding: 30px;
-            background: rgba(255,255,255,0.05);
-            border-radius: 15px;
-            transition: var(--transition);
-            min-width: 250px;
+            gap: 0.5rem;
         }
 
-        .contact-item:hover {
-            background: rgba(255,255,255,0.1);
-            transform: translateY(-5px);
+        .footer-links a:hover {
+            color: var(--accent-orange);
+            transform: translateX(4px);
         }
 
-        .contact-icon {
-            width: 70px;
-            height: 70px;
-            background: var(--primary-blue);
+        .footer-bottom {
+            padding-top: var(--space-md);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-bottom p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.85rem;
+        }
+
+        .footer-bottom a {
+            color: var(--accent-orange);
+        }
+
+        /* ============================================
+           FLOATING ELEMENTS
+           ============================================ */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 2rem;
-            margin-bottom: 20px;
-            color: var(--white);
+            color: white;
+            font-size: 1.75rem;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            transition: all var(--duration-normal) var(--ease-out);
+            animation: whatsapp-pulse 2s ease-in-out infinite;
         }
 
-        .phone-link {
-            font-size: 1.6rem;
-            color: var(--white);
-            font-weight: 700;
-            display: block;
-            margin: 5px 0;
+        .whatsapp-float:hover {
+            transform: scale(1.1) rotate(10deg);
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.6);
         }
 
-        .phone-link:hover { color: var(--whatsapp-green); }
-        .contact-label { color: rgba(255,255,255,0.7); font-size: 0.9rem; }
-
-        /* Footer */
-        footer {
-            background: #1a1a1a;
-            color: #888;
-            text-align: center;
-            padding: 30px;
-            font-size: 0.95rem;
+        @keyframes whatsapp-pulse {
+            0%, 100% { box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4), 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            50% { box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4), 0 0 0 20px rgba(37, 211, 102, 0); }
         }
 
-        footer strong { color: var(--primary-blue); }
-
-        /* Animations */
-        .fade-in {
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 6.5rem;
+            width: 48px;
+            height: 48px;
+            background: var(--bg-dark);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 998;
             opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.6s ease, transform 0.6s ease;
+            visibility: hidden;
+            transition: all var(--duration-normal) var(--ease-out);
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
-        .fade-in.visible {
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            background: var(--accent-orange);
+            transform: translateY(-4px);
+        }
+
+        /* ============================================
+           REVEAL ANIMATIONS
+           ============================================ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 1s var(--ease-out), transform 1s var(--ease-out);
+        }
+
+        .reveal.visible {
             opacity: 1;
             transform: translateY(0);
         }
 
-        /* ========================================
-           RESPONSIVE DESIGN
-           ======================================== */
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 2.2rem; }
-            .hero p { font-size: 1.1rem; }
-            .section-title h2 { font-size: 2rem; }
-            .cta-group { flex-direction: column; }
-            .whatsapp-widget { bottom: 20px; right: 20px; }
-            .whatsapp-float { width: 60px; height: 60px; font-size: 1.8rem; }
-            
-            .lightbox-nav { width: 45px; height: 45px; font-size: 1.8rem; }
-            .lightbox-prev { left: 10px; }
-            .lightbox-next { right: 10px; }
-            .lightbox-close { top: 10px; right: 20px; font-size: 2.5rem; }
-            .lightbox-caption { bottom: 80px; padding: 10px 20px; max-width: 90%; }
-            .lightbox-caption h3 { font-size: 1.1rem; }
-            .lightbox-caption p { font-size: 0.85rem; }
+        .reveal-stagger > * {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
         }
 
-        /* Reduced Motion */
-        @media (prefers-reduced-motion: reduce) {
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
+        .reveal-stagger.visible > * {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-stagger.visible > *:nth-child(1) { transition-delay: 0.1s; }
+        .reveal-stagger.visible > *:nth-child(2) { transition-delay: 0.2s; }
+        .reveal-stagger.visible > *:nth-child(3) { transition-delay: 0.3s; }
+        .reveal-stagger.visible > *:nth-child(4) { transition-delay: 0.4s; }
+        .reveal-stagger.visible > *:nth-child(5) { transition-delay: 0.5s; }
+        .reveal-stagger.visible > *:nth-child(6) { transition-delay: 0.6s; }
+        .reveal-stagger.visible > *:nth-child(7) { transition-delay: 0.7s; }
+
+        /* ============================================
+           RESPONSIVE
+           ============================================ */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .hero-visual {
+                height: 400px;
+                order: -1;
+            }
+
+            .bento-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .bento-card.large,
+            .bento-card.medium {
+                grid-column: span 2;
+                grid-row: span 1;
+            }
+
+            .bento-card.small,
+            .bento-card.wide {
+                grid-column: span 1;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 85%;
+                max-width: 400px;
+                height: 100vh;
+                background: var(--bg-primary);
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+                padding: 3rem;
+                gap: 2rem;
+                transition: right var(--duration-slow) var(--ease-out);
+                box-shadow: var(--shadow-xl);
+                z-index: 999;
+            }
+
+            .nav-menu.active {
+                right: 0;
+            }
+
+            .nav-menu .nav-link {
+                font-size: 1.5rem;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .nav-cta {
+                display: none;
+            }
+
+            .hero {
+                padding: 7rem 0 3rem;
+            }
+
+            .hero-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+
+            .hero-visual {
+                height: 350px;
+            }
+
+            .hero-card-1 { width: 220px; }
+            .hero-card-2 { width: 200px; }
+            .hero-card-3 { width: 180px; }
+
+            .bento-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .bento-card.large,
+            .bento-card.medium,
+            .bento-card.small,
+            .bento-card.wide {
+                grid-column: span 1;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .whatsapp-float {
+                bottom: 1.5rem;
+                right: 1.5rem;
+                width: 54px;
+                height: 54px;
+                font-size: 1.5rem;
+            }
+
+            .scroll-top {
+                right: 5.5rem;
+                bottom: 1.5rem;
+                width: 44px;
+                height: 44px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-actions {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .hero-actions .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .cta-actions {
+                flex-direction: column;
+            }
+
+            .cta-actions .btn {
+                width: 100%;
+                justify-content: center;
             }
         }
     </style>
 </head>
 <body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
 
-    <!-- Header -->
-    <header id="header">
-        <div class="logo-container">
-            <img src="images/logo.jpg" alt="Robert Construction Logo" class="logo">
-            <div class="logo-text">
-                Robert
-                <span>Construction</span>
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-logo">
+            <span>R</span><span>C</span><span>.</span>
+        </div>
+        <div class="preloader-bar"></div>
+        <div class="preloader-text">Building Excellence</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="#home" class="logo">
+                    <div class="logo-mark">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="brand">Robert Construction</span>
+                        <span class="tagline">Premium Building Services</span>
+                    </div>
+                </a>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon" id="themeIcon"></i>
+                    </button>
+                    <a href="#contact" class="nav-cta">
+                        <span>Get Quote</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
             </div>
         </div>
-        <!-- START HIVE TIMES BADGE (YELLOW EDITION) -->
-<style>
-  /* Badge Container */
-  .hive-badge-link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #FFD700; /* Bright Honey Yellow */
-    border: 2px solid #E5C100; /* Slightly darker yellow border */
-    border-radius: 50px; /* Pill shape */
-    padding: 6px 14px;
-    text-decoration: none;
-    transition: all 0.3s ease;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
-    position: relative;
-    overflow: hidden;
-  }
-
-  /* The Honeycomb Icon (SVG) */
-  .hive-icon-svg {
-    width: 18px;
-    height: 18px;
-    fill: #000000; /* Black icon for contrast against yellow */
-    margin-right: 8px;
-    transition: transform 0.3s ease;
-  }
-
-  /* Text Container */
-  .hive-text-group {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.1;
-  }
-
-  /* Main Text */
-  .hive-text {
-    color: #000000; /* Black text for readability */
-    font-size: 13px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-  }
-  
-  /* Sub Text */
-  .hive-subtext {
-    font-size: 9px;
-    font-weight: 600;
-    color: #333333;
-    text-transform: uppercase;
-  }
-
-  /* Hover Effects */
-  .hive-badge-link:hover {
-    background-color: #E5C100; /* Darker yellow on hover */
-    border-color: #C9A900;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-  }
-
-  .hive-badge-link:hover .hive-icon-svg {
-    transform: scale(1.1); /* Icon grows slightly */
-  }
-
-  /* Mobile Adjustments */
-  @media (max-width: 480px) {
-    .hive-badge-link {
-      padding: 5px 10px;
-    }
-    .hive-icon-svg {
-      width: 16px;
-      height: 16px;
-      margin-right: 6px;
-    }
-    .hive-text {
-      font-size: 11px;
-    }
-    .hive-subtext {
-      font-size: 8px;
-      /* Keep subtext on mobile but ensure it fits */
-    }
-  }
-</style>
-
-<!-- The Link -->
-<a href="https://hivetimes.co.za" class="hive-badge-link" target="_blank" rel="noopener" title="Visit Hive Times">
-  
-  <!-- Honeycomb SVG Icon -->
-  <svg class="hive-icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-    <path d="M12 2L14.5 6.5L19 6.5L16.5 11L19 15.5L14.5 15.5L12 20L9.5 15.5L5 15.5L7.5 11L5 6.5L9.5 6.5L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none"/>
-    <path d="M12 7L13.5 9.5L16 9.5L14.5 12L16 14.5L13.5 14.5L12 17L10.5 14.5L8 14.5L9.5 12L8 9.5L10.5 9.5L12 7Z" fill="currentColor"/>
-  </svg>
-
-  <div class="hive-text-group">
-    <span class="hive-text">HIVE</span>
-    <span class="hive-subtext">Member</span>
-  </div>
-
-</a>
-<!-- END HIVE TIMES BADGE -->
-        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </button>
-    </header>
-
-    <!-- Mobile Navigation -->
-    <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
-        <ul>
-            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
-            <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
-            <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
-            <li class="nav-item"><a href="#testimonials" class="nav-link">Reviews</a></li>
-            <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Transforming Spaces with Expert Craftsmanship</h1>
-            <p>Quality construction, renovations, and finishing services that exceed expectations. Your vision, our expertise.</p>
-            <div class="cta-group">
-                <a href="#contact" class="cta-btn">
-                    <i class="fas fa-phone-alt"></i> Get a Free Quote
-                </a>
-                <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I'm%20interested%20in%20your%20services" 
-                   class="cta-btn secondary" target="_blank" rel="noopener">
-                    <i class="fab fa-whatsapp"></i> WhatsApp Us
-                </a>
+    <section class="hero" id="home">
+        <div class="hero-mesh"></div>
+        <div class="hero-grid-bg"></div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="hero-badge-dot"></span>
+                        <span>Trusted Construction Partner</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        <span class="line"><span class="line-inner">Building</span></span>
+                        <span class="line"><span class="line-inner"><span class="accent">dreams</span></span></span>
+                        <span class="line"><span class="line-inner">into reality.</span></span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Expert construction, renovations, and finishing services that exceed expectations. 
+                        Quality craftsmanship, transparent pricing, and reliable delivery for residential 
+                        and commercial properties.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary magnetic">
+                            <span>Get Free Quote</span>
+                            <i class="fas fa-arrow-right btn-icon"></i>
+                        </a>
+                        <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote" 
+                           target="_blank" rel="noopener" class="btn btn-secondary magnetic">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp Us</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <div class="hero-stat-value" data-count="500">0+</div>
+                            <div class="hero-stat-label">Projects Completed</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-value" data-count="15">0+</div>
+                            <div class="hero-stat-label">Years Experience</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-value" data-count="100">0%</div>
+                            <div class="hero-stat-label">Client Satisfaction</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-value" data-count="24">0h</div>
+                            <div class="hero-stat-label">Response Time</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-card hero-card-1">
+                        <div class="hero-card-header">
+                            <div class="hero-card-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <div>
+                                <div class="hero-card-title">Active Project</div>
+                                <div class="hero-card-subtitle">Home Renovation</div>
+                            </div>
+                        </div>
+                        <div class="hero-card-content">
+                            Complete interior transformation with modern finishes and premium materials
+                        </div>
+                        <div class="hero-card-metric">
+                            <div>
+                                <div class="hero-card-metric-value">95%</div>
+                                <div class="hero-card-metric-label">Complete</div>
+                            </div>
+                            <i class="fas fa-chart-line" style="color: var(--accent-orange); font-size: 1.5rem;"></i>
+                        </div>
+                    </div>
+
+                    <div class="hero-card hero-card-2">
+                        <div class="hero-card-header">
+                            <div class="hero-card-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <div>
+                                <div class="hero-card-title">Flooring Install</div>
+                                <div class="hero-card-subtitle">In Progress</div>
+                            </div>
+                        </div>
+                        <div class="hero-card-progress">
+                            <div class="hero-card-progress-bar" style="width: 75%;"></div>
+                        </div>
+                        <div class="hero-card-content" style="margin-top: 1rem;">
+                            <strong style="color: var(--text-primary);">Premium Hardwood</strong>
+                            <span style="color: var(--text-tertiary);"> · 120m²</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-card hero-card-3">
+                        <div class="hero-card-header">
+                            <div class="hero-card-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div>
+                                <div class="hero-card-title">Client Rating</div>
+                                <div class="hero-card-subtitle">Based on 500+ reviews</div>
+                            </div>
+                        </div>
+                        <div class="hero-card-metric">
+                            <div>
+                                <div class="hero-card-metric-value">4.9</div>
+                                <div class="hero-card-metric-label">Average</div>
+                            </div>
+                            <div style="color: #fbbf24;">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-indicator-line"></div>
         </div>
     </section>
 
-    <!-- WhatsApp Floating Widget -->
-    <div class="whatsapp-widget">
-        <div class="whatsapp-tooltip">Chat with us on WhatsApp!</div>
-        <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote" 
-           class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-            <i class="fab fa-whatsapp"></i>
-        </a>
-    </div>
+    <!-- Marquee Services -->
+    <section class="marquee">
+        <div class="marquee-track">
+            <div class="marquee-item"><span class="marquee-dot"></span>Renovations</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Wooden Flooring</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Ceiling Installations</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Painting Services</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Building & Structural</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Rhino Lite Plastering</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Tar Surfacing & Paving</div>
+            <!-- Duplicate for seamless loop -->
+            <div class="marquee-item"><span class="marquee-dot"></span>Renovations</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Wooden Flooring</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Ceiling Installations</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Painting Services</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Building & Structural</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Rhino Lite Plastering</div>
+            <div class="marquee-item"><span class="marquee-dot"></span>Tar Surfacing & Paving</div>
+        </div>
+    </section>
 
     <!-- Services Section -->
-    <section id="services" class="section-padding">
-        <div class="section-title fade-in">
-            <h2>Our Services</h2>
-            <p>Comprehensive construction and renovation solutions for residential and commercial properties</p>
-        </div>
-        
-        <div class="services-grid">
-            <article class="service-card fade-in">
-                <img src="images/renovations.jpg" 
-                     alt="Professional Renovations" class="service-img" loading="lazy">
-                <div class="service-content">
-                    <div class="service-icon"><i class="fas fa-home"></i></div>
-                    <h3>Professional Renovations</h3>
-                    <p>Complete home and office makeovers to breathe new life into your property with modern finishes.</p>
-                    <a href="#" class="whatsapp-btn" onclick="sendWhatsapp('Renovations'); return false;">
-                        <i class="fab fa-whatsapp"></i> Get Quote
-                    </a>
-                </div>
-            </article>
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">Our Services</div>
+                <h2 class="section-title">Comprehensive construction <span class="serif">solutions</span> for every need.</h2>
+                <p class="section-description">
+                    From complete home makeovers to specialized finishing work, we deliver quality 
+                    craftsmanship with attention to detail and transparent pricing.
+                </p>
+            </div>
 
-            <article class="service-card fade-in">
-                <img src="images/woodernfloooring.jpg" 
-                     alt="Premium Wooden Flooring" class="service-img" loading="lazy">
-                <div class="service-content">
-                    <div class="service-icon"><i class="fas fa-layer-group"></i></div>
-                    <h3>Premium Wooden Flooring</h3>
-                    <p>Installation and restoration of all types of wooden flooring - from classic to contemporary styles.</p>
-                    <a href="#" class="whatsapp-btn" onclick="sendWhatsapp('Wooden Flooring'); return false;">
-                        <i class="fab fa-whatsapp"></i> Get Quote
+            <div class="bento-grid reveal-stagger">
+                <div class="bento-card large dark">
+                    <div class="bento-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="bento-title">Professional Renovations</h3>
+                    <p class="bento-description">
+                        Complete home and office makeovers to breathe new life into your property 
+                        with modern finishes. From concept to completion, we transform spaces with 
+                        quality materials and expert craftsmanship.
+                    </p>
+                    <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote%20for%20Renovations" 
+                       target="_blank" rel="noopener" class="bento-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Get Quote</span>
                     </a>
+                    <div class="bento-visual">
+                        <i class="fas fa-home"></i>
+                    </div>
                 </div>
-            </article>
 
-            <article class="service-card fade-in">
-                <img src="images/ceiling.jpg" 
-                     alt="Ceiling Installations" class="service-img" loading="lazy">
-                <div class="service-content">
-                    <div class="service-icon"><i class="fas fa-th-large"></i></div>
-                    <h3>Ceiling Installations</h3>
-                    <p>Expert ceiling repairs, installations, and decorative designs for a polished finish.</p>
-                    <a href="#" class="whatsapp-btn" onclick="sendWhatsapp('Ceilings'); return false;">
-                        <i class="fab fa-whatsapp"></i> Get Quote
-                    </a>
+                <div class="bento-card medium accent">
+                    <div class="bento-stat">15+</div>
+                    <div class="bento-stat-label">Years Experience</div>
+                    <p class="bento-description" style="margin-top: 1rem;">
+                        Delivering quality construction services with proven expertise.
+                    </p>
                 </div>
-            </article>
 
-            <article class="service-card fade-in">
-                <img src="images/painting.jpg" 
-                     alt="Interior & Exterior Painting" class="service-img" loading="lazy">
-                <div class="service-content">
-                    <div class="service-icon"><i class="fas fa-paint-roller"></i></div>
-                    <h3>Interior & Exterior Painting</h3>
-                    <p>High-quality painting services using premium paints for lasting, beautiful results.</p>
-                    <a href="#" class="whatsapp-btn" onclick="sendWhatsapp('Painting'); return false;">
-                        <i class="fab fa-whatsapp"></i> Get Quote
+                <div class="bento-card small">
+                    <div class="bento-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 class="bento-title" style="font-size: 1.15rem;">Wooden Flooring</h3>
+                    <p class="bento-description">Premium hardwood installation and restoration.</p>
+                    <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote%20for%20Wooden%20Flooring" 
+                       target="_blank" rel="noopener" class="bento-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Get Quote</span>
                     </a>
                 </div>
-            </article>
 
-            <article class="service-card fade-in">
-                <img src="images/building.jpg" 
-                     alt="Building & Structural Work" class="service-img" loading="lazy">
-                <div class="service-content">
-                    <div class="service-icon"><i class="fas fa-hard-hat"></i></div>
-                    <h3>Building & Structural</h3>
-                    <p>General building work and structural solutions with attention to safety and quality.</p>
-                    <a href="#" class="whatsapp-btn" onclick="sendWhatsapp('Building Work'); return false;">
-                        <i class="fab fa-whatsapp"></i> Get Quote
+                <div class="bento-card small">
+                    <div class="bento-icon">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <h3 class="bento-title" style="font-size: 1.15rem;">Ceiling Installations</h3>
+                    <p class="bento-description">Expert repairs and decorative designs.</p>
+                    <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote%20for%20Ceilings" 
+                       target="_blank" rel="noopener" class="bento-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Get Quote</span>
                     </a>
                 </div>
-            </article>
 
-            <article class="service-card fade-in">
-                <img src="images/rhinopaint.jpg" 
-                     alt="Rhino Lite Plastering" class="service-img" loading="lazy">
-                <div class="service-content">
-                    <div class="service-icon"><i class="fas fa-trowel"></i></div>
-                    <h3>Rhino Lite Plastering</h3>
-                    <p>Smooth, professional plastering finishes that prepare your walls for perfection.</p>
-                    <a href="#" class="whatsapp-btn" onclick="sendWhatsapp('Rhino Lite'); return false;">
-                        <i class="fab fa-whatsapp"></i> Get Quote
+                <div class="bento-card wide">
+                    <div class="bento-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3 class="bento-title" style="font-size: 1.3rem;">Interior & Exterior Painting</h3>
+                    <p class="bento-description">High-quality painting services using premium paints for lasting, beautiful results.</p>
+                    <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote%20for%20Painting" 
+                       target="_blank" rel="noopener" class="bento-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Get Quote</span>
                     </a>
                 </div>
-            </article>
 
-            <article class="service-card fade-in">
-                <img src="images/tar.jpg" 
-                     alt="Tar Surfacing & Paving" class="service-img" loading="lazy">
-                <div class="service-content">
-                    <div class="service-icon"><i class="fas fa-road"></i></div>
-                    <h3>Tar Surfacing & Paving</h3>
-                    <p>Durable paving and tar surfacing for driveways, parking areas, and commercial spaces.</p>
-                    <a href="#" class="whatsapp-btn" onclick="sendWhatsapp('Tar Surfacing & Paving'); return false;">
-                        <i class="fab fa-whatsapp"></i> Get Quote
+                <div class="bento-card wide">
+                    <div class="bento-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3 class="bento-title" style="font-size: 1.3rem;">Building & Structural Work</h3>
+                    <p class="bento-description">General building work and structural solutions with attention to safety and quality.</p>
+                    <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote%20for%20Building%20Work" 
+                       target="_blank" rel="noopener" class="bento-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Get Quote</span>
                     </a>
                 </div>
-            </article>
+
+                <div class="bento-card small">
+                    <div class="bento-icon">
+                        <i class="fas fa-trowel"></i>
+                    </div>
+                    <h3 class="bento-title" style="font-size: 1.15rem;">Rhino Lite Plastering</h3>
+                    <p class="bento-description">Smooth, professional plastering finishes.</p>
+                    <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote%20for%20Rhino%20Lite" 
+                       target="_blank" rel="noopener" class="bento-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Get Quote</span>
+                    </a>
+                </div>
+
+                <div class="bento-card small">
+                    <div class="bento-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3 class="bento-title" style="font-size: 1.15rem;">Tar Surfacing & Paving</h3>
+                    <p class="bento-description">Durable paving for driveways and parking areas.</p>
+                    <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote%20for%20Tar%20Surfacing" 
+                       target="_blank" rel="noopener" class="bento-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Get Quote</span>
+                    </a>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Gallery Section -->
-    <section id="gallery" class="section-padding gallery-section">
-        <div class="section-title fade-in">
-            <h2>Our Projects</h2>
-            <p>Browse through our portfolio of completed projects - Click to view full size</p>
-        </div>
-        <div class="gallery-grid">
-            <figure class="gallery-item fade-in" onclick="openLightbox(0)" tabindex="0" role="button" aria-label="View Home Renovation project">
-                <img src="images/1.jpg" alt="Home Renovation Project" loading="lazy">
-                <figcaption class="gallery-overlay">
-                    <h3>Home Renovation</h3>
-                    <p>Complete interior transformation</p>
-                </figcaption>
-            </figure>
-            <figure class="gallery-item fade-in" onclick="openLightbox(1)" tabindex="0" role="button" aria-label="View Wooden Flooring project">
-                <img src="images/2.jpg" alt="Wooden Flooring Installation" loading="lazy">
-                <figcaption class="gallery-overlay">
-                    <h3>Wooden Flooring</h3>
-                    <p>Premium hardwood installation</p>
-                </figcaption>
-            </figure>
-            <figure class="gallery-item fade-in" onclick="openLightbox(2)" tabindex="0" role="button" aria-label="View Driveway Paving project">
-                <img src="images/3.jpg" alt="Driveway Paving" loading="lazy">
-                <figcaption class="gallery-overlay">
-                    <h3>Driveway Paving</h3>
-                    <p>Durable paving solution</p>
-                </figcaption>
-            </figure>
-            <figure class="gallery-item fade-in" onclick="openLightbox(3)" tabindex="0" role="button" aria-label="View Interior Painting project">
-                <img src="images/4.jpg" alt="Interior Painting" loading="lazy">
-                <figcaption class="gallery-overlay">
-                    <h3>Interior Painting</h3>
-                    <p>Modern color schemes</p>
-                </figcaption>
-            </figure>
-            <figure class="gallery-item fade-in" onclick="openLightbox(4)" tabindex="0" role="button" aria-label="View Ceiling Installation project">
-                <img src="images/5.jpg" alt="Ceiling Installation" loading="lazy">
-                <figcaption class="gallery-overlay">
-                    <h3>Ceiling Work</h3>
-                    <p>Professional finish</p>
-                </figcaption>
-            </figure>
-            <figure class="gallery-item fade-in" onclick="openLightbox(5)" tabindex="0" role="button" aria-label="View Exterior Renovation project">
-                <img src="images/6.jpg" alt="Exterior Renovation" loading="lazy">
-                <figcaption class="gallery-overlay">
-                    <h3>Exterior Work</h3>
-                    <p>Facade improvement</p>
-                </figcaption>
-            </figure>
-            <figure class="gallery-item fade-in" onclick="openLightbox(6)" tabindex="0" role="button" aria-label="View Kitchen Renovation project">
-                <img src="images/7.jpg" alt="Kitchen Renovation" loading="lazy">
-                <figcaption class="gallery-overlay">
-                    <h3>Kitchen Remodel</h3>
-                    <p>Modern kitchen design</p>
-                </figcaption>
-            </figure>
+    <section class="section" id="gallery" style="background: var(--bg-tertiary);">
+        <div class="container">
+            <div class="section-header center reveal">
+                <div class="section-label" style="justify-content: center;">Our Projects</div>
+                <h2 class="section-title">Craftsmanship <span class="serif">showcased</span>.</h2>
+                <p class="section-description">
+                    Browse through our portfolio of completed projects. Click any image to view full size.
+                </p>
+            </div>
+
+            <div class="gallery-grid reveal-stagger">
+                <figure class="gallery-item" onclick="openLightbox(0)" tabindex="0" role="button" aria-label="View Home Renovation project">
+                    <img src="images/1.jpg" alt="Home Renovation Project" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Home Renovation</h3>
+                        <p>Complete interior transformation</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(1)" tabindex="0" role="button" aria-label="View Wooden Flooring project">
+                    <img src="images/2.jpg" alt="Wooden Flooring Installation" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Wooden Flooring</h3>
+                        <p>Premium hardwood installation</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(2)" tabindex="0" role="button" aria-label="View Driveway Paving project">
+                    <img src="images/3.jpg" alt="Driveway Paving" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Driveway Paving</h3>
+                        <p>Durable paving solution</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(3)" tabindex="0" role="button" aria-label="View Interior Painting project">
+                    <img src="images/4.jpg" alt="Interior Painting" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Interior Painting</h3>
+                        <p>Modern color schemes</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(4)" tabindex="0" role="button" aria-label="View Ceiling Installation project">
+                    <img src="images/5.jpg" alt="Ceiling Installation" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Ceiling Work</h3>
+                        <p>Professional finish</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(5)" tabindex="0" role="button" aria-label="View Exterior Renovation project">
+                    <img src="images/6.jpg" alt="Exterior Renovation" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Exterior Work</h3>
+                        <p>Facade improvement</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(6)" tabindex="0" role="button" aria-label="View Kitchen Renovation project">
+                    <img src="images/7.jpg" alt="Kitchen Renovation" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Kitchen Remodel</h3>
+                        <p>Modern kitchen design</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(0)" tabindex="0" role="button" aria-label="View Home Renovation project">
+                    <img src="https://user13883.na.imgto.link/public/20260709/image.avif" alt="Home Renovation Project" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Home Renovation</h3>
+                        <p>Complete interior transformation</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(1)" tabindex="0" role="button" aria-label="View Wooden Flooring project">
+                    <img src="https://user13883.na.imgto.link/public/20260709/image-1.avif" alt="Wooden Flooring Installation" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Wooden Flooring</h3>
+                        <p>Premium hardwood installation</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(2)" tabindex="0" role="button" aria-label="View Driveway Paving project">
+                    <img src="https://user13883.na.imgto.link/public/20260709/image-2.avif" alt="Driveway Paving" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Driveway Paving</h3>
+                        <p>Durable paving solution</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(3)" tabindex="0" role="button" aria-label="View Interior Painting project">
+                    <img src="https://user13883.na.imgto.link/public/20260709/image-3.avif" alt="Interior Painting" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Interior Painting</h3>
+                        <p>Modern color schemes</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(4)" tabindex="0" role="button" aria-label="View Ceiling Installation project">
+                    <img src="https://user13883.na.imgto.link/public/20260709/image-4.avif" alt="Ceiling Installation" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Ceiling Work</h3>
+                        <p>Professional finish</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(5)" tabindex="0" role="button" aria-label="View Exterior Renovation project">
+                    <img src="https://user13883.na.imgto.link/public/20260709/image-5.avif" alt="Exterior Renovation" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Exterior Work</h3>
+                        <p>Facade improvement</p>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-item" onclick="openLightbox(6)" tabindex="0" role="button" aria-label="View Kitchen Renovation project">
+                    <img src="https://user13883.na.imgto.link/public/20260709/image-6.avif" alt="Kitchen Renovation" loading="lazy">
+                    <figcaption class="gallery-overlay">
+                        <h3>Kitchen Remodel</h3>
+                        <p>Modern kitchen design</p>
+                    </figcaption>
+                </figure>
+                
+            </div>
         </div>
     </section>
 
@@ -1212,7 +2565,6 @@ gtag('config', 'G-DTPGZ964FD');
                 <i class="fas fa-chevron-right"></i>
             </button>
             <img src="" alt="Gallery Image" class="lightbox-img" id="lightbox-img">
-            <div class="lightbox-counter" id="lightbox-counter" aria-live="polite"></div>
             <div class="lightbox-caption">
                 <h3 id="caption-title"></h3>
                 <p id="caption-desc"></p>
@@ -1221,84 +2573,268 @@ gtag('config', 'G-DTPGZ964FD');
     </div>
 
     <!-- Testimonials -->
-    <section id="testimonials" class="section-padding testimonials">
-        <div class="section-title fade-in">
-            <h2>What Our Clients Say</h2>
-            <p>Trusted by homeowners and businesses alike</p>
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header center reveal">
+                <div class="section-label" style="justify-content: center; color: var(--accent-orange);">Testimonials</div>
+                <h2 class="section-title">Trusted by <span class="serif">homeowners</span> and businesses.</h2>
+            </div>
+
+            <div class="testimonials-slider reveal">
+                <div class="testimonial-track">
+                    <div class="testimonial-slides" id="testimonialSlides">
+                        <div class="testimonial-slide">
+                            <p class="testimonial-quote">
+                                Robert Construction transformed our home completely. The wooden flooring 
+                                and painting work was top-notch. Professional, timely, and excellent quality!
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">SJ</div>
+                                <div class="testimonial-info">
+                                    <div class="testimonial-name">Sarah Johnson</div>
+                                    <div class="testimonial-role">Homeowner</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <p class="testimonial-quote">
+                                Outstanding service from start to finish. They paved our driveway and 
+                                renovated our kitchen. Highly recommended for any construction work!
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">MT</div>
+                                <div class="testimonial-info">
+                                    <div class="testimonial-name">Michael Thompson</div>
+                                    <div class="testimonial-role">Property Owner</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <p class="testimonial-quote">
+                                Exceptional craftsmanship and attention to detail. The team was professional 
+                                and completed our office renovation on time. Will definitely use them again!
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">JM</div>
+                                <div class="testimonial-info">
+                                    <div class="testimonial-name">Jennifer Martinez</div>
+                                    <div class="testimonial-role">Business Owner</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-controls">
+                    <button class="testimonial-btn" id="prevBtn" aria-label="Previous">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <div class="testimonial-dots" id="testimonialDots">
+                        <div class="testimonial-dot active" data-index="0"></div>
+                        <div class="testimonial-dot" data-index="1"></div>
+                        <div class="testimonial-dot" data-index="2"></div>
+                    </div>
+                    <button class="testimonial-btn" id="nextBtn" aria-label="Next">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
         </div>
-        <div class="testimonial-grid">
-            <article class="testimonial-card fade-in">
-                <div class="stars" aria-label="5 out of 5 stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card reveal">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to start your <span class="serif">project?</span></h2>
+                    <p class="cta-description">
+                        Get a free quote today and discover how we can transform your space with 
+                        quality craftsmanship and reliable service.
+                    </p>
+                    <div class="cta-actions">
+                        <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote" 
+                           target="_blank" rel="noopener" class="btn btn-primary magnetic">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp Us</span>
+                        </a>
+                        <a href="tel:0710450760" class="btn btn-secondary magnetic">
+                            <i class="fas fa-phone"></i>
+                            <span>071 045 0760</span>
+                        </a>
+                    </div>
                 </div>
-                <p>"Robert Construction Company transformed our home completely. The wooden flooring and painting work was top-notch. Professional, timely, and excellent quality!"</p>
-                <footer class="testimonial-author">- Sarah J.</footer>
-            </article>
-            <article class="testimonial-card fade-in">
-                <div class="stars" aria-label="5 out of 5 stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                </div>
-                <p>"Outstanding service from start to finish. They paved our driveway and renovated our kitchen. Highly recommended for any construction work!"</p>
-                <footer class="testimonial-author">- Michael T.</footer>
-            </article>
-            <article class="testimonial-card fade-in">
-                <div class="stars" aria-label="5 out of 5 stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i>
-                </div>
-                <p>"Exceptional craftsmanship and attention to detail. The team was professional and completed our office renovation on time. Will definitely use them again!"</p>
-                <footer class="testimonial-author">- Jennifer M.</footer>
-            </article>
+            </div>
         </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section-padding contact-section">
-        <div class="section-title fade-in">
-            <h2>Contact Us</h2>
-            <div class="line" style="width: 80px; height: 4px; background-color: var(--whatsapp-green); margin: 15px auto; border-radius: 2px;"></div>
-            <p style="margin-top: 25px; color: rgba(255,255,255,0.9); font-size: 1.1rem;">
-                Ready to start your project? Call or WhatsApp us today for a free quote.
-            </p>
-        </div>
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">Contact</div>
+                <h2 class="section-title">Let's build <span class="serif">together.</span></h2>
+                <p class="section-description">
+                    Ready to start your project? Call or WhatsApp us today for a free quote. 
+                    We respond within 24 hours.
+                </p>
+            </div>
 
-        <div class="contact-grid">
-            <div class="contact-item fade-in">
-                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
-                <span class="contact-label">Call Us</span>
-                <a href="tel:0710450760" class="phone-link">071 045 0760</a>
-                <a href="tel:0633184185" class="phone-link">063 318 4185</a>
-            </div>
-            <div class="contact-item fade-in">
-                <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
-                <span class="contact-label">WhatsApp</span>
-                <a href="https://wa.me/27710450760" class="phone-link" target="_blank" rel="noopener">071 045 0760</a>
-                <span style="color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-top: 5px;">Quick Response</span>
-            </div>
-            <div class="contact-item fade-in">
-                <div class="contact-icon"><i class="fas fa-clock"></i></div>
-                <span class="contact-label">Working Hours</span>
-                <span style="font-size: 1.1rem; margin-top: 5px;">Mon - Fri: 8AM - 5PM</span>
-                <span style="color: rgba(255,255,255,0.6); font-size: 0.9rem;">Sat: 9AM - 1PM</span>
+            <div class="contact-grid">
+                <div class="contact-cards reveal-stagger">
+                    <a href="tel:0710450760" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">Call Us</div>
+                            <div class="contact-value">071 045 0760</div>
+                        </div>
+                    </a>
+
+                    <a href="tel:0633184185" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">Alternative</div>
+                            <div class="contact-value">063 318 4185</div>
+                        </div>
+                    </a>
+
+                    <a href="https://wa.me/27710450760" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">WhatsApp</div>
+                            <div class="contact-value">071 045 0760</div>
+                        </div>
+                    </a>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">Working Hours</div>
+                            <div class="contact-value">Mon - Fri: 8AM - 5PM</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal" style="display: flex; align-items: center; justify-content: center;">
+                    <div style="text-align: center; padding: 3rem; background: var(--bg-card); border-radius: var(--radius-lg); border: 1px solid var(--border-light); box-shadow: var(--shadow-lg);">
+                        <div style="width: 80px; height: 80px; background: var(--gradient-warm); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 2.5rem; color: white;">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Quality Guaranteed</h3>
+                        <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
+                            Every project comes with our commitment to excellence. We use premium materials, 
+                            skilled craftsmen, and proven techniques to deliver results that exceed expectations.
+                        </p>
+                        <div style="display: flex; gap: 2rem; justify-content: center; margin-top: 2rem;">
+                            <div>
+                                <div style="font-family: var(--font-display); font-size: 2rem; font-weight: 600; color: var(--accent-orange);">100%</div>
+                                <div style="font-size: 0.8rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.1em;">Satisfaction</div>
+                            </div>
+                            <div>
+                                <div style="font-family: var(--font-display); font-size: 2rem; font-weight: 600; color: var(--accent-orange);">500+</div>
+                                <div style="font-size: 0.8rem; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.1em;">Projects</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 <strong>Hivetimes.co.za</strong>. All Rights Reserved.</p>
-        <p style="margin-top: 8px; font-size: 0.85rem;">Building Dreams, One Project at a Time</p>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#home" class="logo">
+                            <div class="logo-mark">
+                                <i class="fas fa-hard-hat"></i>
+                            </div>
+                            <div class="logo-text">
+                                <span class="brand">Robert Construction</span>
+                                <span class="tagline">Premium Building Services</span>
+                            </div>
+                        </a>
+                        <p>
+                            Expert construction, renovations, and finishing services. Quality craftsmanship 
+                            that transforms spaces and exceeds expectations.
+                        </p>
+                        <div class="footer-social">
+                            <a href="https://wa.me/27710450760" target="_blank" rel="noopener" aria-label="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="tel:0710450760" aria-label="Phone">
+                                <i class="fas fa-phone"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Navigate</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#testimonials">Reviews</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#services">Renovations</a></li>
+                            <li><a href="#services">Wooden Flooring</a></li>
+                            <li><a href="#services">Painting</a></li>
+                            <li><a href="#services">Ceilings</a></li>
+                            <li><a href="#services">Building</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <ul class="footer-links">
+                            <li><a href="tel:0710450760"><i class="fas fa-phone"></i> 071 045 0760</a></li>
+                            <li><a href="tel:0633184185"><i class="fas fa-phone"></i> 063 318 4185</a></li>
+                            <li><a href="https://wa.me/27710450760" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+                            <li><a href="#contact"><i class="fas fa-clock"></i> Mon-Fri: 8AM-5PM</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 <a href="https://hivetimes.co.za" target="_blank" rel="noopener">Hivetimes.co.za</a>. All Rights Reserved.</p>
+                <p>Building Dreams, One Project at a Time</p>
+            </div>
+        </div>
     </footer>
 
-    <!-- JavaScript -->
-    <script>
-        'use strict';
+    <!-- Floating Elements -->
+    <a href="https://wa.me/27710450760?text=Hi%20Robert%20Construction,%20I%20need%20a%20quote" 
+       target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
 
-        // ========================================
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // ============================================
         // GALLERY IMAGES CONFIGURATION
-        // ========================================
+        // ============================================
         const GALLERY_IMAGES = [
             { src: 'images/1.jpg', title: 'Home Renovation', desc: 'Complete interior transformation with modern finishes' },
             { src: 'images/2.jpg', title: 'Wooden Flooring', desc: 'Premium hardwood installation and finishing' },
@@ -1312,108 +2848,190 @@ gtag('config', 'G-DTPGZ964FD');
         let currentImageIndex = 0;
         let isMenuOpen = false;
 
-        // ========================================
-        // DOM ELEMENTS
-        // ========================================
-        const header = document.getElementById('header');
-        const hamburger = document.getElementById('hamburger');
-        const navMenu = document.getElementById('navMenu');
-        const navLinks = document.querySelectorAll('.nav-link');
-        const lightbox = document.getElementById('lightbox');
-
-        // ========================================
-        // HEADER SCROLL EFFECT
-        // ========================================
-        window.addEventListener('scroll', () => {
-            header.classList.toggle('scrolled', window.scrollY > 100);
-        }, { passive: true });
-
-        // ========================================
-        // HAMBURGER MENU FUNCTIONS
-        // ========================================
-        function toggleMenu() {
-            isMenuOpen = !isMenuOpen;
-            
-            hamburger.classList.toggle('active', isMenuOpen);
-            navMenu.classList.toggle('active', isMenuOpen);
-            hamburger.setAttribute('aria-expanded', isMenuOpen);
-            
-            document.body.style.overflow = isMenuOpen ? 'hidden' : '';
-            
-            if (isMenuOpen) {
-                const firstFocusable = navMenu.querySelector('a');
-                if (firstFocusable) firstFocusable.focus();
-            }
-        }
-
-        function closeMenu() {
-            if (isMenuOpen) {
-                isMenuOpen = false;
-                hamburger.classList.remove('active');
-                navMenu.classList.remove('active');
-                hamburger.setAttribute('aria-expanded', 'false');
-                document.body.style.overflow = '';
-                hamburger.focus();
-            }
-        }
-
-        // Hamburger click event
-        hamburger.addEventListener('click', (e) => {
-            e.stopPropagation();
-            toggleMenu();
+        // ============================================
+        // PRELOADER
+        // ============================================
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('preloader').classList.add('hidden');
+            }, 1800);
         });
 
-        // Close menu when clicking a nav link
-        navLinks.forEach(link => {
+        // ============================================
+        // CUSTOM CURSOR
+        // ============================================
+        const cursorDot = document.getElementById('cursorDot');
+        const cursorRing = document.getElementById('cursorRing');
+        let mouseX = 0, mouseY = 0;
+        let ringX = 0, ringY = 0;
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            cursorDot.style.left = mouseX + 'px';
+            cursorDot.style.top = mouseY + 'px';
+        });
+
+        function animateRing() {
+            ringX += (mouseX - ringX) * 0.15;
+            ringY += (mouseY - ringY) * 0.15;
+            cursorRing.style.left = ringX + 'px';
+            cursorRing.style.top = ringY + 'px';
+            requestAnimationFrame(animateRing);
+        }
+        animateRing();
+
+        // Hover effect on interactive elements
+        const hoverElements = document.querySelectorAll('a, button, .bento-card, .gallery-item, .contact-card');
+        hoverElements.forEach(el => {
+            el.addEventListener('mouseenter', () => cursorRing.classList.add('hover'));
+            el.addEventListener('mouseleave', () => cursorRing.classList.remove('hover'));
+        });
+
+        // ============================================
+        // SCROLL PROGRESS
+        // ============================================
+        const scrollProgress = document.getElementById('scrollProgress');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrollPercent = (scrollTop / docHeight) * 100;
+            scrollProgress.style.width = scrollPercent + '%';
+        });
+
+        // ============================================
+        // NAVIGATION
+        // ============================================
+        const nav = document.getElementById('nav');
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        hamburger.addEventListener('click', () => {
+            isMenuOpen = !isMenuOpen;
+            hamburger.classList.toggle('active', isMenuOpen);
+            navMenu.classList.toggle('active', isMenuOpen);
+            document.body.style.overflow = isMenuOpen ? 'hidden' : '';
+        });
+
+        document.querySelectorAll('.nav-link').forEach(link => {
             link.addEventListener('click', () => {
-                closeMenu();
-                const targetId = link.getAttribute('href');
-                if (targetId.startsWith('#')) {
-                    const targetElement = document.querySelector(targetId);
-                    if (targetElement) {
-                        targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }
+                if (isMenuOpen) {
+                    isMenuOpen = false;
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    document.body.style.overflow = '';
                 }
             });
         });
 
-        // Close menu when clicking outside
-        document.addEventListener('click', (e) => {
-            if (isMenuOpen && 
-                !navMenu.contains(e.target) && 
-                !hamburger.contains(e.target)) {
-                closeMenu();
-            }
+        // ============================================
+        // THEME TOGGLE
+        // ============================================
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const html = document.documentElement;
+
+        // Load saved theme
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        html.setAttribute('data-theme', savedTheme);
+        updateThemeIcon(savedTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeIcon(newTheme);
         });
 
-        // Close menu on Escape key
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && isMenuOpen) {
-                e.preventDefault();
-                closeMenu();
-            }
-        });
-
-        // Close menu on window resize
-        window.addEventListener('resize', () => {
-            if (window.innerWidth > 768 && isMenuOpen) {
-                closeMenu();
-            }
-        });
-
-        // ========================================
-        // WHATSAPP INTEGRATION
-        // ========================================
-        function sendWhatsapp(serviceName) {
-            const phoneNumber = '27710450760';
-            const message = `Hi Robert Construction, I am interested in a quote for ${serviceName}.`;
-            const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
-            window.open(url, '_blank', 'noopener');
+        function updateThemeIcon(theme) {
+            themeIcon.className = theme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
         }
 
-        // ========================================
+        // ============================================
+        // SMOOTH SCROLL
+        // ============================================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                
+                const target = document.querySelector(href);
+                if (target) {
+                    e.preventDefault();
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // ============================================
+        // REVEAL ANIMATIONS
+        // ============================================
+        const revealElements = document.querySelectorAll('.reveal, .reveal-stagger');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // ============================================
+        // COUNTER ANIMATION
+        // ============================================
+        const counters = document.querySelectorAll('[data-count]');
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const el = entry.target;
+                    const target = parseInt(el.getAttribute('data-count'));
+                    const suffix = el.textContent.replace(/[0-9]/g, '');
+                    const duration = 2000;
+                    const startTime = performance.now();
+
+                    function updateCounter(currentTime) {
+                        const elapsed = currentTime - startTime;
+                        const progress = Math.min(elapsed / duration, 1);
+                        const easeOut = 1 - Math.pow(1 - progress, 3);
+                        const current = Math.floor(easeOut * target);
+                        el.textContent = current + suffix;
+                        
+                        if (progress < 1) {
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            el.textContent = target + suffix;
+                        }
+                    }
+                    requestAnimationFrame(updateCounter);
+                    counterObserver.unobserve(el);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counters.forEach(counter => counterObserver.observe(counter));
+
+        // ============================================
         // LIGHTBOX FUNCTIONS
-        // ========================================
+        // ============================================
+        const lightbox = document.getElementById('lightbox');
+
         function openLightbox(index) {
             currentImageIndex = index;
             updateLightbox();
@@ -1434,7 +3052,6 @@ gtag('config', 'G-DTPGZ964FD');
         function updateLightbox() {
             const { src, title, desc } = GALLERY_IMAGES[currentImageIndex];
             const img = document.getElementById('lightbox-img');
-            const counter = document.getElementById('lightbox-counter');
             const captionTitle = document.getElementById('caption-title');
             const captionDesc = document.getElementById('caption-desc');
 
@@ -1443,7 +3060,6 @@ gtag('config', 'G-DTPGZ964FD');
             setTimeout(() => {
                 img.src = src;
                 img.alt = title;
-                counter.textContent = `${currentImageIndex + 1} / ${GALLERY_IMAGES.length}`;
                 captionTitle.textContent = title;
                 captionDesc.textContent = desc;
                 img.style.opacity = '1';
@@ -1490,36 +3106,98 @@ gtag('config', 'G-DTPGZ964FD');
             }
         });
 
-        // ========================================
-        // SCROLL ANIMATION (INTERSECTION OBSERVER)
-        // ========================================
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
+        // ============================================
+        // TESTIMONIAL SLIDER
+        // ============================================
+        const slides = document.getElementById('testimonialSlides');
+        const dots = document.querySelectorAll('.testimonial-dot');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        let currentSlide = 0;
+        const totalSlides = 3;
+
+        function goToSlide(index) {
+            currentSlide = index;
+            slides.style.transform = `translateX(-${currentSlide * 100}%)`;
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === currentSlide);
             });
-        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        }
 
-        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        nextBtn.addEventListener('click', () => {
+            goToSlide((currentSlide + 1) % totalSlides);
+        });
 
-        // ========================================
-        // SMOOTH SCROLL ENHANCEMENT
-        // ========================================
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
+        prevBtn.addEventListener('click', () => {
+            goToSlide((currentSlide - 1 + totalSlides) % totalSlides);
+        });
+
+        dots.forEach((dot, i) => {
+            dot.addEventListener('click', () => goToSlide(i));
+        });
+
+        // Auto-play
+        let autoPlayInterval = setInterval(() => {
+            goToSlide((currentSlide + 1) % totalSlides);
+        }, 6000);
+
+        // Pause on hover
+        const slider = document.querySelector('.testimonials-slider');
+        slider.addEventListener('mouseenter', () => clearInterval(autoPlayInterval));
+        slider.addEventListener('mouseleave', () => {
+            autoPlayInterval = setInterval(() => {
+                goToSlide((currentSlide + 1) % totalSlides);
+            }, 6000);
+        });
+
+        // ============================================
+        // SCROLL TO TOP
+        // ============================================
+        const scrollTopBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ============================================
+        // MAGNETIC BUTTONS
+        // ============================================
+        document.querySelectorAll('.magnetic').forEach(btn => {
+            btn.addEventListener('mousemove', (e) => {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                btn.style.transform = `translate(${x * 0.15}px, ${y * 0.15}px)`;
+            });
+
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = 'translate(0, 0)';
             });
         });
 
-        // Prevent default on WhatsApp buttons
-        document.querySelectorAll('.whatsapp-btn').forEach(btn => {
-            btn.addEventListener('click', (e) => e.preventDefault());
-        });
+        // ============================================
+        // PARALLAX HERO CARDS
+        // ============================================
+        const heroVisual = document.querySelector('.hero-visual');
+        if (heroVisual) {
+            document.addEventListener('mousemove', (e) => {
+                const x = (e.clientX / window.innerWidth - 0.5) * 20;
+                const y = (e.clientY / window.innerHeight - 0.5) * 20;
+                
+                const cards = heroVisual.querySelectorAll('.hero-card');
+                cards.forEach((card, i) => {
+                    const speed = (i + 1) * 0.5;
+                    card.style.transform = `translate(${x * speed}px, ${y * speed}px)`;
+                });
+            });
+        }
     </script>
 </body>
 </html>
